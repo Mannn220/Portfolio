@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins";
+
+}
+
+:root {
+        --bgcolor: #080808;
+        --second-bg-color: #101010;
+        --text-color: white;
+        --main-color: rgb(32, 32, 155);
+
+}
+
+html{
+    font-size: 60%;
+    overflow-x: hidden;
+
+}
+body{
+    background: var(--bgcolor);
+    color: var(--text-color);
+
+}
+.header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 4rem 15%;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+#menu-icon{
+    font-size: 3.5rem;
+    color: var(--main-color)
+    display: none;
+}
+.logo{
+    font-size: 3rem;
+    color: var(--text-color);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3 ease-in-out;
+
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+span{
+    background: linear-gradient(
+        270deg, 
+        #00d4ff 10%,
+       #3b82f6 100%
+    );
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 8px rgba(0, 212, 255, 0.7));
+}
