@@ -41,7 +41,7 @@ body{
 }
 #menu-icon{
     font-size: 3.5rem;
-    color: var(--main-color)
+    color: var(--main-color);
     display: none;
 }
 .logo{
@@ -65,3 +65,36 @@ span{
     color: transparent;
     filter: drop-shadow(0 0 8px rgba(0, 212, 255, 0.7));
 }
+.navbar a{
+    font-size: 1.8rem;
+    color: var(--text-color);
+    margin-left: 4rem;  
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    border-bottom: 3px solid transparent;
+}
+.navbar a:hover{
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+
+}
+.gradient-btn{
+    font-size: 1.8rem;
+    padding: 1rem 2rem;
+    border-radius: 3rem;
+    background: linear-gradient(
+        270deg, 
+        #00d4ff 10%,
+       #3b82f6 100%
+    );
+    filter: drop-shadow(0 0 8px rgba(0, 212, 255, 0.7));
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color: white;
+    border: none;
+    text-wrap: nowrap;
+}
+.gradient-btn:hover{ 
+    transform: scale(1.05s);
+} 
