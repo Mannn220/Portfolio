@@ -269,3 +269,57 @@ section{
 .hobby-card p{
     font-size: 1.6rem;
 }
+.education{
+    background-color: var(--bgcolor);
+    color: black;
+}
+.education h2{
+    color: var(--text-color);
+}
+.education-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    align-items: stretch;
+    gap: 2.5rem;
+}
+.education-box{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #123179;
+    height: 600px;
+    border-radius: 3rem;
+    cursor: pointer;
+    border: 5px solid transparent;
+    transition: 0.4s ease-in-out;
+}
+.education-box:hover{
+    background-color: var(--second-bg-color);
+    color: var(--main-color);
+    border: 3px solid var(--main-color);
+    transform: scale(1.03);
+}
+.education-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 4rem 2.5rem;
+}
+.education-info h4{
+    font-size: 2.2rem;
+    margin: 2rem 0 1rem;
+    font-weight: 800;
+}
+.education-info p{
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: 1.7;
+}
+.education-info img{
+    width: 18rem;
+    height: 18rem;
+    border-radius: 2rem;
+    object-fit: contain; 
+}
