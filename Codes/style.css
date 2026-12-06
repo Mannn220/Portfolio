@@ -234,6 +234,7 @@ section{
     place-items: center;
     gap: 3rem;
     row-gap: 5rem;
+    align-items: stretch;
 }
 .hobby-card{
     display: flex;
