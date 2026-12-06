@@ -23,7 +23,7 @@
             <a href="#contact">Contact</a>
         </nav>
 
-            <button class="gradient-btn">Contact Me</button>
+            <button class="gradient-btn" onclick="copyEmail(this)">Contact Me</button>
         
 
     </header>
@@ -208,23 +208,24 @@
 
         <h2 class="heading">Contact <span>Me</span></h2>
 
-        <form action="#">
+        <form action="https://api.web3forms.com/submit"  method="POST">
+            <input type="hidden" name="access_key" value="18f6f467-bb35-49b2-9c44-c8182fa79746">
 
             <div class="input-group">
                 <div class="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email" placeholder="Email">
+                    <input type="text" name="name" placeholder="Full Name">
+                    <input type="email" name="email"  placeholder="Email">
 
                 </div>
 
                 <div class="input-box">
-                    <input type="number" placeholder="Phone Number">
-                    <input type="text" placeholder="Subject">
+                    <input type="tel" name="phone" placeholder="Phone Number">
+                    <input type="text" name="subject" placeholder="Subject">
                 </div>
             </div>
 
             <div class="input-group2">
-                <textarea name="" id="" placeholder="Your Message" col="30" rows="10"></textarea>
+                <textarea name="message" id="message" placeholder="Your Message" col="30" rows="10"></textarea>
                 <input type="submit" value="Send Message" class="btn">
             </div>
         </form>

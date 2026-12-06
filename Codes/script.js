@@ -5,3 +5,8 @@ menuIcon.onclick = () => {
     menuIcon.classList.toggle('bx-x');
     navbar.classList.toggle('active');
 }
+function copyEmail(btn) {
+    navigator.clipboard.writeText('Emmandeveyra20@gmail.com');
+    btn.textContent = 'Email Copied!';
+    setTimeout(() => btn.textContent = 'Contact Me', 1500);
+}
