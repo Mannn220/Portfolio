@@ -98,8 +98,6 @@ span{
 }
 .gradient-btn:hover{ 
     transform: scale(1.05s);
-    box-shadow: 0 0 25px var(--main-color),
-                0 0 50px var(--main-color);
 } 
 
 section{
@@ -205,10 +203,18 @@ section{
     text-align: left;
 }
 .about-content p{
-    font-size: 1.8rem;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    line-height: 2.5rem;
 }
 .about-content .btn{
     margin: 3rem 0;
+}
+.more-text{
+    display: none;
+}
+.more-text.show{
+    display: block;
 }
 
 ::-webkit-scrollbar{
