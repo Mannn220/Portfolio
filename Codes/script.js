@@ -22,3 +22,11 @@ readMoreBtn.addEventListener('click', () => {
         readMoreBtn.textContent = 'Read More'
     }
 });
+const form = document.querySelector('.contact form');
+
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    await fetch(form.action, { method: 'POST', body: new FormData(form) });
+    alert('Message sent!');
+    form.reset();
+});
