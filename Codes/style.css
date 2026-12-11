@@ -338,6 +338,41 @@ section{
     object-fit: contain; 
 }
 
+.faq {
+    min-height: auto;
+    background-color: var(--second-bg-color);
+}
+.faq-list {
+    max-width: 80rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.faq-list details {
+    background: var(--bgcolor);
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    padding: 2rem 3rem;
+    box-shadow: 0 0 5px var(--main-color);
+    transition: 0.3s ease;
+}
+.faq-list details[open],
+.faq-list details:hover {
+    box-shadow: 0 0 20px var(--main-color);
+}
+.faq-list summary {
+    font-size: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.faq-list p {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    margin-top: 1.5rem;
+    color: #cbd5e1;
+}
+
 .contact{
     background-color: var(--bgcolor);
 }
@@ -431,6 +466,7 @@ section{
     .home-content{
         align-items: center;
         text-align: center;
+        width: 100%;
     }
     .home-img img{
         width: 55vw;
