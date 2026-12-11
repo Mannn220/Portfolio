@@ -468,6 +468,9 @@ section{
         text-align: center;
         width: 100%;
     }
+    .home-content h1{
+        font-size: 6rem;
+    }
     .home-img img{
         width: 55vw;
         height: 55vw;
